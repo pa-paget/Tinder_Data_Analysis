@@ -1,5 +1,10 @@
 # Dynamiques de rencontre et facteurs de succès : Étude de cas Tinder
 
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![Role](https://img.shields.io/badge/Role-Data%20Analyst-blue)
+![Tools](https://img.shields.io/badge/Tools-Python%20%7C%20Seaborn%20%7C%20Plotly-yellow)
+![Category](https://img.shields.io/badge/Category-Behavioral%20Analysis-red)
+
 ## 📌 Présentation du projet
 Ce projet d'analyse exploratoire (EDA) a été réalisé dans un but pédagogique pour comprendre les mécanismes de décision lors de speed dating. À partir de données de speed-dating, j'ai cherché à identifier ce qui pousse réellement deux personnes à vouloir se revoir.
 
